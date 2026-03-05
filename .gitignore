@@ -1,0 +1,32 @@
+# Logs
+tests/logs/*.log
+tests/logs/*.txt
+!tests/logs/.gitkeep
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/.pytest_cache/
+*.pyc
+
+# Node/React
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+
+# Vercel/Netlify/Hosting
+.vercel
+.netlify
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Ignore test water sample images if any
+*.jpg
+*.jpeg
+*.png
+!sample_water_microscope.png
